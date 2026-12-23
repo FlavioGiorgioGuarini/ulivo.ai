@@ -8,7 +8,7 @@ Durante il colloquio o la trattativa con Marco Bianchi, apri **Menu** nella barr
 
 ## L’ulivo e la villa
 
-La tanica indica l’avanzamento di Qwen3 quando il browser avvia il modello locale. Se preferisci evitare il download iniziale di circa 350 MB, scegli **Entra con la guida**. Sui dispositivi con risparmio dati, sui dispositivi touch con impostazioni predefinite e in assenza di WebGPU, la tanica segue la preparazione della villa. **Attiva audio** aggiunge il suono della pompa e dell’olio.
+All’apertura della pagina principale, Qwen3 si avvia automaticamente anche su telefoni e tablet compatibili, anche su rete mobile. Al primo accesso scarica circa 350 MB. La tanica segue il progresso del modello e raggiunge il 100% dopo l’inizializzazione di Qwen3 e la preparazione della scena. Agli accessi successivi il browser riutilizza i file locali se disponibili. **Attiva audio** aggiunge il suono della pompa e dell’olio. La grafica parte da **Cinematic**, salvo preferenze salvate. Se il dispositivo fatica a mantenere la fluidità, il gioco può ridurre i dettagli.
 
 Scegli un ramo per il colloquio, la negoziazione, Olivia, la visita libera, le 12 maglie o le impostazioni grafiche e audio. **Altre opzioni** raccoglie la modalità 2D, le preferenze dell’AI, le voci e il microfono. Puoi usare anche Tab e Invio.
 
@@ -24,7 +24,7 @@ La pausa con Olivia è separata dalla conversazione. Nel percorso commerciale in
 
 ## Requisiti e riservatezza
 
-Si gioca nel browser via HTTPS. Per la scena serve WebGL 2. Su un computer recente con WebGPU è possibile usare Qwen3 sul dispositivo. L’opzione è nella schermata iniziale. Il primo caricamento del modello richiede circa 350 MB. La guida adattiva è disponibile durante il caricamento, sui dispositivi senza WebGPU e per le risposte che non superano i controlli. La dicitura del turno distingue il percorso generativo da quello guidato.
+Si gioca nel browser via HTTPS. La scena richiede WebGL 2 e Qwen3 richiede WebGPU. **Entra con la guida** interrompe il download per questa sessione. Se hai disattivato l’AI nelle preferenze o Qwen3 non è disponibile, la tanica indica il caricamento della villa con la guida adattiva. Puoi riattivare l’AI in **Altre opzioni**. La guida interviene anche sulle risposte che non superano i controlli. La dicitura del turno distingue il percorso generativo da quello guidato.
 
 La voce richiede l’autorizzazione del microfono e al primo utilizzo può richiedere altri 100–200 MB. Whisper Base trascrive nel browser. Sono disponibili voci sintetiche, clip di apertura e una sintesi di riserva con Kokoro. Su alcuni dispositivi la prima risposta richiede più tempo. Se scegli la dettatura opzionale, il browser può usare i propri servizi di riconoscimento vocale.
 
