@@ -4,6 +4,8 @@
 
 Una simulazione interattiva di Flavio Giorgio Guarini per il caso Academy Night. Questo progetto dimostrativo indipendente esplora come cambia un colloquio quando l’interlocutore ascolta le risposte.
 
+Durante il colloquio o la trattativa con Marco Bianchi, apri **Menu** nella barra in alto. **Riprendi** mantiene la prova e il testo in bozza. **Schermata principale** e **Visita libera** chiudono la prova in corso e scartano le risposte non salvate.
+
 ## Una prova di tre minuti
 
 1. Apri **Entra in ufficio** e raggiungi la recruiter. Puoi saltare l’introduzione o scegliere il percorso senza 3D.
