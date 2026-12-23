@@ -23,10 +23,16 @@ Il sito carica file statici da GitHub Pages e componenti dei modelli da Hugging 
 Questa repository pubblica contiene la versione web eseguibile. [Componenti e attribuzioni](licenses/Crediti.md).
 
 
+## Dodici incontri a Villa Fassini
+
+[Inizia la visita libera alla reception](https://flaviogiorgioguarini.github.io/ulivo.ai/#visita). Esplora il piano rialzato dell’edificio A. Per camminare usa WASD, le frecce o il joystick sullo schermo. Trascina per guardarti intorno. Quando qualcuno ti saluta, tocca la statuetta o il suo invito per giocare. Con **Torna alla visita** riprendi da dove ti eri fermato.
+
+Per ritrovare chi hai incontrato, apri **Mappa di Villa Fassini**. Sul telefono la trovi in **Mappa e menu**. Scegli una stanza nella pianta per raggiungerla. I nomi appaiono dopo la scoperta. I saluti sono scritti e accompagnati da un gesto, salvo con il movimento ridotto.
+
 ## La formazione segreta
 
-Dalla home tocca la foglia del logo oppure [apri le 12 maglie](https://flaviogiorgioguarini.github.io/ulivo.ai/#squadra). Scegli una maglia, leggi la consegna e prova. I giochi facoltativi sono ispirati ai ruoli della formazione. Le decisioni e i dati sono di fantasia. Solo i numeri delle maglie conquistate restano nel browser, separati dal colloquio. Per la sorpresa in 3D raggiungi la reception durante l’esplorazione libera e suona due volte il campanello.
+Dalla home tocca la foglia del logo oppure [apri le 12 maglie](https://flaviogiorgioguarini.github.io/ulivo.ai/#squadra). Scegli una maglia, leggi la consegna e prova. I giochi facoltativi sono ispirati ai ruoli della formazione. Le decisioni e i dati sono di fantasia. Il browser ricorda solo i numeri delle persone incontrate e delle maglie conquistate. I due conteggi sono indipendenti e separati dal colloquio. Per la sorpresa in 3D raggiungi la reception durante l’esplorazione libera e suona due volte il campanello.
 
 Su Android TV con un browser compatibile prova la [modalità TV](https://flaviogiorgioguarini.github.io/ulivo.ai/?tv=1) con frecce e OK. Per Apple TV duplica lo schermo via AirPlay e usa i controlli del dispositivo di origine. Quando WebGL 2, WebGPU o il microfono non sono disponibili, usa il colloquio senza 3D, la guida e il testo.
 
-Apri **Scopri le 12 statuette 3D** dal campo o **Vedi in 3D** da una sfida. Puoi ruotare la figura trascinandola o usando i pulsanti, passare al **Primo piano** e scegliere **Gioca**. Il browser carica un modello alla volta. Se il 3D è indisponibile, tutte le sfide rimangono accessibili dalle maglie.
+Apri **Scopri le 12 statuette 3D** dal campo o **Vedi in 3D** da una sfida. Puoi ruotare la figura trascinandola o usando i pulsanti, passare al **Primo piano** e scegliere **Gioca**. La galleria carica un modello alla volta. Durante la visita vengono caricate solo le statuette vicine. Se il 3D è indisponibile, tutte le sfide rimangono accessibili dalle maglie.

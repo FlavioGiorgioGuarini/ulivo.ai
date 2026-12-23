@@ -11,4 +11,4 @@ Progetto dimostrativo indipendente di Flavio Giorgio Guarini. Ulivo.ai, Academy 
 - [Transformers.js](https://github.com/huggingface/transformers.js), [MLC WebLLM](https://github.com/mlc-ai/web-llm), Web Runtime, tokenizers e XGrammar. Apache 2.0.
 - [Qwen3 0.6B](https://huggingface.co/mlc-ai/Qwen3-0.6B-q4f16_1-MLC), Qwen Team e MLC, modello opzionale. [Kokoro 82M](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX), hexgrad e ONNX Community. Pesi caricati su richiesta. Apache 2.0. Lessico per la sintesi ricavato da parole della simulazione con eSpeak NG. Profili vocali miscelati per il progetto.
 
-- Statuette della squadra realizzate con Seedream 5.5 e TRELLIS 2 tramite Higgsfield, preparate in Blender 5.3.1 e ottimizzate con Meshoptimizer. La formazione e le sfide sono interpretazioni creative delle figurine del team.
+- Statuette della squadra realizzate con Seedream 5.5 e TRELLIS 2 tramite Higgsfield, preparate in Blender 5.3.1 e ottimizzate con Meshoptimizer. I gesti di saluto sono animati in tempo reale con Three.js. La formazione e le sfide sono interpretazioni creative delle figurine del team.
