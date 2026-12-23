@@ -5,10 +5,13 @@
   <meta name="description" content="Un colloquio 3D a Villa Fassini. Progetto dimostrativo indipendente di Flavio Giorgio Guarini.">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#090909"><title>Il tuo contributo · Ulivo.ai Academy</title>
+  <script>
+    window.ulivoTitleTrack = fetch('./assets/music/before-the-interview.m4a', {priority:'high'}).catch(()=>null)
+  </script>
   <link rel="icon" href="/ulivo.ai/ulivo.svg">
   <link rel="preload" href="/ulivo.ai/assets/academy/latta-evo.glb" as="fetch" crossorigin>
-  <script type="module" crossorigin src="/ulivo.ai/assets/index-DKVpyyYA.js"></script>
-  <link rel="stylesheet" crossorigin href="/ulivo.ai/assets/index-BqHae0Hj.css">
+  <script type="module" crossorigin src="/ulivo.ai/assets/index-jU5_Tl_k.js"></script>
+  <link rel="stylesheet" crossorigin href="/ulivo.ai/assets/index-BkH1A8er.css">
 </head>
 <body data-phase="home" data-press="loading">
   <canvas id="world" aria-label="Ufficio tridimensionale dell’Academy. Puoi usare il percorso assistito." role="img"></canvas>
@@ -34,8 +37,7 @@
           <div class="press-line"><span id="press-label" role="status">Preparazione della scena</span><strong id="press-pct">0%</strong></div>
           <progress id="press-level" aria-labelledby="press-label" max="100" value="0"></progress>
           <div id="press-info">Villa Fassini · Roma</div>
-          <div id="audio-hint" hidden role="status">Tocca lo schermo per sentire l’audio.</div>
-          <div class="press-actions"><button id="pour-sound" data-sound aria-pressed="true">Disattiva audio</button><button id="bypass">Entra con la guida</button></div>
+          <div class="press-actions"><button id="pour-sound" data-sound aria-pressed="false">Audio in attesa</button><button id="bypass">Entra con la guida</button></div>
         </div>
       </section>
       <div id="tree-menu" hidden>
