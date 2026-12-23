@@ -6,14 +6,14 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#090909"><title>Il tuo contributo · Ulivo.ai Academy</title>
   <link rel="icon" href="/ulivo.ai/ulivo.svg">
-  <script type="module" crossorigin src="/ulivo.ai/assets/index-CL8eiaW4.js"></script>
-  <link rel="stylesheet" crossorigin href="/ulivo.ai/assets/index-CqI3fFmn.css">
+  <script type="module" crossorigin src="/ulivo.ai/assets/index-aQNgnhI0.js"></script>
+  <link rel="stylesheet" crossorigin href="/ulivo.ai/assets/index-CzoKOIpK.css">
 </head>
 <body data-phase="home">
   <canvas id="world" aria-label="Ufficio tridimensionale dell’Academy. Puoi usare il percorso assistito." role="img"></canvas>
   <div id="fade"></div><div class="vignette"></div>
   <header>
-    <div class="brand"><img src="/ulivo.ai/ulivo.svg" alt="" width="31" height="31">Ulivo.ai <span>Academy</span></div>
+    <div class="brand"><button id="squad-logo" title="Scopri la formazione" aria-label="Scopri la formazione" aria-haspopup="dialog"><img src="/ulivo.ai/ulivo.svg" alt="" width="31" height="31"></button>Ulivo.ai <span>Academy</span></div>
     <div class="journey" aria-label="Percorso"><span>Preparati</span><i></i><span>Dialoga</span><i></i><span>Rifletti</span></div>
     <div class="buttons">
       <button id="book" class="glass book" aria-label="Quaderno"><svg viewBox="0 0 24 24"><path d="M5 4a2 2 0 0 1 2-2h12v17H7a2 2 0 1 0 0 4h12M5 4v17M9 2v17M12 7h4"/></svg><span>Quaderno</span></button>
@@ -46,7 +46,7 @@
       <div class="input-links"><button class="link" id="mic-check">Prova il microfono</button>
       <button class="link" id="accessible">Vai al colloquio senza 3D</button>
       <button class="link" id="brief">La tua consegna</button>
-      <button class="link" id="voices">Confronta le voci</button></div>
+      <button class="link" id="voices">Confronta le voci</button><button class="link" id="squad-entry" aria-haspopup="dialog">✦ 12 maglie</button></div>
     </section>
     <section id="roam" hidden aria-label="Esplorazione libera">
       <button id="tour-more" class="glass" aria-controls="tour-nav" aria-expanded="false">Mappa e menu</button>
@@ -54,7 +54,7 @@
         <small>Roma · Esplorazione libera</small>
         <strong id="tour-title"></strong>
         <select id="destination" aria-label="Spostamento rapido"><option value="">Vai a un luogo…</option></select>
-        <button id="desk-sit" hidden aria-keyshortcuts="P">Usa la postazione<span class="key-tip"> · P</span></button>
+        <button id="squad-found" hidden aria-haspopup="dialog"></button><button id="desk-sit" hidden aria-keyshortcuts="P">Usa la postazione<span class="key-tip"> · P</span></button>
         <button id="ring" hidden aria-keyshortcuts="B">Suona il campanello<span class="key-tip"> · B</span></button>
         <button id="open-atlas" aria-haspopup="dialog">Mappa di Villa Fassini ↗</button><div><button id="tour-eye">Prima persona</button><button id="tour-light">Giorno</button><button id="tour-home">Menu</button></div>
       </aside>

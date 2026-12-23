@@ -22,3 +22,9 @@ Il sito carica file statici da GitHub Pages e componenti dei modelli da Hugging 
 
 Questa repository pubblica contiene la versione web eseguibile. [Componenti e attribuzioni](licenses/Crediti.md).
 
+
+## La formazione segreta
+
+Dalla home tocca la foglia del logo oppure [apri le 12 maglie](https://flaviogiorgioguarini.github.io/ulivo.ai/#squadra). Scegli una maglia, leggi la consegna e prova. I giochi facoltativi sono ispirati ai ruoli della formazione. Le decisioni e i dati sono di fantasia. Solo i numeri delle maglie conquistate restano nel browser, separati dal colloquio. Per la sorpresa in 3D raggiungi la reception durante l’esplorazione libera e suona due volte il campanello.
+
+Su Android TV con un browser compatibile prova la [modalità TV](https://flaviogiorgioguarini.github.io/ulivo.ai/?tv=1) con frecce e OK. Per Apple TV duplica lo schermo via AirPlay e usa i controlli del dispositivo di origine. Quando WebGL 2, WebGPU o il microfono non sono disponibili, usa il colloquio senza 3D, la guida e il testo.
