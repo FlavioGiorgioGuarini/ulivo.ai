@@ -1,0 +1,24 @@
+# Il tuo contributo · Ulivo.ai Academy
+
+[**Entra in ufficio**](https://flaviogiorgioguarini.github.io/ulivo.ai/)
+
+Una simulazione interattiva di Flavio Giorgio Guarini per il caso Academy Night. Questo progetto dimostrativo indipendente esplora come cambia un colloquio quando l’interlocutore ascolta le risposte.
+
+## Una prova di tre minuti
+
+1. Apri **Entra in ufficio** e raggiungi la recruiter. Puoi saltare l’introduzione o scegliere il percorso senza 3D.
+2. Usa **Parla**, racconta un episodio di fantasia e termina il turno. Ascolta la registrazione e correggi la trascrizione prima di confermare. Puoi sempre scrivere.
+3. Prova a descrivere un risultato di squadra. Al secondo tentativo spiega la tua scelta personale. Osserva la domanda successiva e confronta le evidenze nel Quaderno.
+
+La pausa con Olivia è separata dalla conversazione. Nel percorso commerciale incontri Marco Bianchi, responsabile acquisti di un’impresa manifatturiera. L’esplorazione libera permette di visitare Villa Fassini, ricostruita a scopo narrativo.
+
+## Requisiti e riservatezza
+
+Si gioca nel browser via HTTPS. Per la scena serve WebGL 2. Su un computer recente con WebGPU è possibile usare Qwen3 sul dispositivo. L’opzione è nella schermata iniziale. Il primo caricamento del modello richiede circa 350 MB. La guida adattiva è disponibile durante il caricamento, sui dispositivi senza WebGPU e per le risposte che non superano i controlli. La dicitura del turno distingue il percorso generativo da quello guidato.
+
+La voce richiede l’autorizzazione del microfono e al primo utilizzo può richiedere altri 100–200 MB. Whisper Base trascrive nel browser. Sono disponibili voci sintetiche, clip di apertura e una sintesi di riserva con Kokoro. Su alcuni dispositivi la prima risposta richiede più tempo. Se scegli la dettatura opzionale, il browser può usare i propri servizi di riconoscimento vocale.
+
+Il sito carica file statici da GitHub Pages e componenti dei modelli da Hugging Face e GitHub. I dati della prova vengono elaborati sul dispositivo nella modalità predefinita. Il Quaderno consente di salvare appunti nel browser. Usa esempi inventati e controlla sempre il testo. I suggerimenti servono a esercitarsi e non costituiscono una valutazione di idoneità professionale.
+
+Questa repository pubblica contiene la versione web eseguibile. [Componenti e attribuzioni](licenses/Crediti.md).
+

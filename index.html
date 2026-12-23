@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Un colloquio 3D a Villa Fassini. Progetto dimostrativo indipendente di Flavio Giorgio Guarini.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#090909"><title>Il tuo contributo · Ulivo.ai Academy</title>
+  <link rel="icon" href="/ulivo.ai/ulivo.svg">
+  <script type="module" crossorigin src="/ulivo.ai/assets/index-BwycN3H_.js"></script>
+  <link rel="stylesheet" crossorigin href="/ulivo.ai/assets/index-qgr2jKKD.css">
+</head>
+<body data-phase="home">
+  <canvas id="world" aria-label="Ufficio tridimensionale dell’Academy. Puoi usare il percorso assistito." role="img"></canvas>
+  <div id="fade"></div><div class="vignette"></div>
+  <header>
+    <div class="brand"><img src="/ulivo.ai/ulivo.svg" alt="" width="31" height="31">Ulivo.ai <span>Academy</span></div>
+    <div class="journey" aria-label="Percorso"><span>Preparati</span><i></i><span>Dialoga</span><i></i><span>Rifletti</span></div>
+    <div class="buttons">
+      <button id="book" class="glass book" aria-label="Quaderno"><svg viewBox="0 0 24 24"><path d="M5 4a2 2 0 0 1 2-2h12v17H7a2 2 0 1 0 0 4h12M5 4v17M9 2v17M12 7h4"/></svg><span>Quaderno</span></button>
+      <button id="options" class="glass square" aria-label="Pausa e impostazioni"><svg viewBox="0 0 24 24"><path d="M4 6h7m4 0h5M4 12h3m4 0h9M4 18h10m4 0h2"/><circle cx="13" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section id="home">
+      <div class="eyebrow"><span class="dot"></span> Progetto dimostrativo <b>/</b> Academy Night</div>
+      <h1>Il tuo<br>contributo<span>.</span></h1>
+      <p>Racconta alla recruiter un episodio di fantasia.<br>Olivia ti aiuterà a migliorare la risposta.</p>
+      <div class="chapters">
+        <button id="enter" disabled>
+          <img src="/ulivo.ai/assets/softskills/recruiter.webp" width="62" height="62" alt="">
+          <span><small>Colloquio di lavoro</small><strong>Entra in ufficio</strong><em>Colloquio a voce · 3D</em></span><i aria-hidden="true">↗</i>
+        </button>
+        <button id="commerciale" disabled>
+          <img src="/ulivo.ai/assets/softskills/neutro.webp" width="62" height="62" alt="">
+          <span><small>Negoziazione commerciale</small><strong>Incontra Marco Bianchi</strong><em>Sala Acquisti · 3D</em></span><i aria-hidden="true">→</i>
+        </button>
+      </div>
+      <div class="ways"><button class="glass" id="explore" disabled>Esplorazione libera</button><button class="link" id="plain">Percorso in 2D</button></div>
+      <div id="load" role="status">Preparazione della scena…</div>
+      <label id="intro-choice" hidden><input id="intro" type="checkbox" checked> Inizia da Villa Fassini <span>25 s</span></label>
+      <div class="controls-web"><label><input id="captions" type="checkbox" checked> Sottotitoli</label>
+      <label id="dictation-label"><input id="dictation" type="checkbox"> Dettatura del browser</label></div>
+      <div id="engines"><button type="button" id="intelligence" aria-pressed="false">Attiva AI · 350 MB</button>
+      <small id="engine-hint">La guida è subito disponibile. L’AI genera le battute sul dispositivo.</small></div>
+      <span id="web-privacy">Whisper trascrive sul dispositivo. La dettatura facoltativa può usare i server del browser. Al primo uso la voce scarica 100–200 MB.</span>
+      <div class="input-links"><button class="link" id="mic-check">Prova il microfono</button>
+      <button class="link" id="accessible">Vai al colloquio senza 3D</button>
+      <button class="link" id="brief">La tua consegna</button>
+      <button class="link" id="voices">Confronta le voci</button></div>
+    </section>
+    <section id="roam" hidden aria-label="Esplorazione libera">
+      <button id="tour-more" class="glass" aria-controls="tour-nav" aria-expanded="false">Mappa e menu</button>
+      <aside id="tour-nav" class="glass">
+        <small>Roma · Esplorazione libera</small>
+        <strong id="tour-title"></strong>
+        <select id="destination" aria-label="Spostamento rapido"><option value="">Vai a un luogo…</option></select>
+        <button id="desk-sit" hidden aria-keyshortcuts="P">Usa la postazione<span class="key-tip"> · P</span></button>
+        <button id="ring" hidden aria-keyshortcuts="B">Suona il campanello<span class="key-tip"> · B</span></button>
+        <button id="open-atlas" aria-haspopup="dialog">Mappa di Villa Fassini ↗</button><div><button id="tour-eye">Prima persona</button><button id="tour-light">Giorno</button><button id="tour-home">Menu</button></div>
+      </aside>
+      <nav class="glass" id="desk-controls" hidden aria-label="Postazione di lavoro">
+        <button id="desk-hr" aria-label="Raggiungi la recruiter">Recruiter</button>
+        <button id="desk-buyer" aria-label="Raggiungi Marco Bianchi">Marco</button>
+        <button id="desk-plan">Pianta</button>
+        <button id="desk-close" aria-keyshortcuts="Escape">Alzati<span class="key-tip"> · Esc</span></button>
+      </nav>
+      <button class="glass" id="tour-zoom" aria-expanded="false" aria-label="Ingrandisci o riduci la mappa">
+        <canvas id="tour-map" width="600" height="376"></canvas>
+        <span id="tour-range"></span>
+      </button>
+      <div id="tour-help" class="glass">WASD · Trascina per guardare · Tocca gli oggetti o premi I</div>
+      <button id="tour-use" class="primary" hidden></button>
+    </section>
+    <dialog id="atlas" aria-labelledby="atlas-heading">
+      <header><div><small>ROMA　 /　 ELIS</small><h2 id="atlas-heading">Villa Fassini</h2></div><button class="glass" id="atlas-back" aria-label="Chiudi mappa">Chiudi ×</button></header>
+      <nav aria-label="Piani e parco"></nav>
+      <div class="guide-grid">
+        <div><p id="atlas-stats"></p><div id="atlas-plan"><svg viewBox="0 0 1000 620" role="img" aria-label="Pianta del livello"></svg></div><p id="atlas-note"></p></div>
+        <div id="atlas-destinations" aria-label="Raggiungi un luogo"></div>
+      </div>
+    </dialog>
+    <section id="film" hidden aria-label="Introduzione">
+      <div><small>Roma · ELIS</small><h2>Villa Fassini</h2></div>
+      <button class="glass" id="skip">Salta introduzione <span>→</span></button>
+    </section>
+    <section id="move" hidden>
+      <div id="pad" aria-hidden="true"><div></div></div>
+      <div class="prompt glass">
+        <small id="objective">Fai capire cosa hai fatto tu</small>
+        <p id="guide">Usa WASD, le frecce o tocca il pavimento. Trascina per guardarti intorno.</p>
+        <button id="approach" aria-describedby="guide" class="primary">Raggiungi la recruiter <span>→</span></button>
+        <button id="greeting" hidden>Riascolta il saluto</button>
+      </div>
+    </section>
+    <section id="business" hidden></section>
+    <section id="table" hidden>
+      <div id="duo" aria-label="Partecipanti">
+        <figure><div class="you" aria-hidden="true"><svg viewBox="0 0 96 96"><path d="M12 43v10m9-20v30m9-43v56m9-39v22m9-45v68m9-55v42m9-35v28m9-33v38m9-26v14"/></svg></div><figcaption>Flavio <span>· Tu</span></figcaption></figure>
+        <figure><img src="/ulivo.ai/assets/softskills/recruiter.webp" alt=""><figcaption>Recruiter <span>· HR</span></figcaption></figure>
+      </div>
+      <div class="table-top">
+        <button id="shot" class="glass">Vedi il tavolo</button>
+        <button id="objects" class="glass">Oggetti</button>
+        <button id="end" class="glass">Termina</button>
+      </div>
+      <div class="console">
+        <div class="captions">
+          <small id="speaker">Recruiter</small>
+          <p id="question" aria-atomic="true"></p>
+          <span id="thread" hidden></span>
+          <span id="answer"></span>
+        </div>
+        <button id="compare" class="glass" hidden>Confronta</button>
+        <div class="scope" id="live-scope" hidden></div>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+        <form id="write" hidden>
+          <label for="draft" class="visually-hidden">La tua risposta</label>
+          <textarea id="draft" aria-describedby="question" autocomplete="off" spellcheck="false" maxlength="1400" placeholder="Scrivi la tua risposta…" rows="2"></textarea>
+          <button type="submit" class="primary" id="submit">Invia</button>
+        </form>
+        <div class="bar glass">
+          <button id="mode" class="subtle">Testo</button>
+          <button id="talk" aria-describedby="notice" class="primary">Parla</button>
+          <button id="listen" class="subtle">Riascolta</button>
+          <button id="tutor" class="subtle green" aria-label="Olivia · Pausa privata" title="Pausa privata con Olivia">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg>Olivia
+          </button>
+        </div>
+        <p class="notice" id="notice">Prima di inviare controlli la trascrizione. Audio temporaneo sul dispositivo.</p>
+      </div>
+    </section>
+    <section class="pane glass" id="olivia" hidden>
+      <img class="tutor-photo" src="/ulivo.ai/assets/softskills/olivia.webp" alt=""><small>Quaderno · Pausa privata</small>
+      <h2>Un momento<br>con Olivia</h2>
+      <p id="hint" aria-live="polite" aria-atomic="true"></p>
+      <small id="hint-state" role="status" hidden></small>
+      <p class="muted">Microfono spento. La recruiter non riceve questo suggerimento.</p>
+      <div class="actions"><button id="back" aria-describedby="hint" class="primary">Torna al colloquio</button><button id="listenHint" class="subtle">Riascolta</button></div>
+    </section>
+    <section class="pane glass" id="summary" hidden tabindex="-1"></section>
+    <div id="alert" role="alert" hidden></div>
+  </main>
+  <dialog id="course" aria-label="Negoziazione commerciale"></dialog>
+  <dialog id="modal" aria-labelledby="modal-heading"><div id="panel"></div></dialog>
+</body></html>
