@@ -6,10 +6,11 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#090909"><title>Il tuo contributo · Ulivo.ai Academy</title>
   <link rel="icon" href="/ulivo.ai/ulivo.svg">
-  <script type="module" crossorigin src="/ulivo.ai/assets/index-D5t4zHSh.js"></script>
-  <link rel="stylesheet" crossorigin href="/ulivo.ai/assets/index-Q0_a-v4K.css">
+  <link rel="preload" href="/ulivo.ai/assets/academy/latta-evo.glb" as="fetch" crossorigin>
+  <script type="module" crossorigin src="/ulivo.ai/assets/index-DOX--yKJ.js"></script>
+  <link rel="stylesheet" crossorigin href="/ulivo.ai/assets/index-BhTwrDyv.css">
 </head>
-<body data-phase="home">
+<body data-phase="home" data-press="loading">
   <canvas id="world" aria-label="Ufficio tridimensionale dell’Academy. Puoi usare il percorso assistito." role="img"></canvas>
   <div id="fade"></div><div class="vignette"></div>
   <header>
@@ -22,23 +23,55 @@
     </div>
   </header>
   <main>
-    <section id="home">
-      <div class="eyebrow"><span class="dot"></span> Progetto dimostrativo <b>/</b> Academy Night</div>
-      <h1>Il tuo<br>contributo<span>.</span></h1>
-      <p>Racconta alla recruiter un episodio di fantasia.<br>Olivia ti aiuterà a migliorare la risposta.</p>
-      <div class="chapters">
-        <button id="enter" disabled>
-          <img src="/ulivo.ai/assets/softskills/recruiter.webp" width="62" height="62" alt="">
-          <span><small>Colloquio di lavoro</small><strong>Entra in ufficio</strong><em>Colloquio a voce · 3D</em></span><i aria-hidden="true">↗</i>
-        </button>
-        <button id="commerciale" disabled>
-          <img src="/ulivo.ai/assets/softskills/neutro.webp" width="62" height="62" alt="">
-          <span><small>Negoziazione commerciale</small><strong>Incontra Marco Bianchi</strong><em>Sala Acquisti · 3D</em></span><i aria-hidden="true">→</i>
-        </button>
-      </div>
-      <div class="ways"><button class="glass" id="explore" disabled>Esplorazione libera</button><button class="link" id="plain">Percorso in 2D</button></div>
-      <div id="load" role="status">Preparazione della scena…</div>
+    <section id="home" class="orchard">
+      <canvas id="grove" aria-hidden="true"></canvas>
+      <section id="press" aria-label="Caricamento Academy">
+        <div class="press-top"><img src="/ulivo.ai/ulivo.svg" alt="" width="34" height="34">Ulivo.ai <span>Academy</span></div>
+        <div id="press-meter">
+          <div class="press-line"><span id="press-label" role="status">Preparazione della scena</span><strong id="press-pct">0%</strong></div>
+          <progress id="press-level" aria-labelledby="press-label" max="100" value="0"></progress>
+          <div id="press-info">Villa Fassini · Roma</div>
+          <div class="press-actions"><button id="pour-sound" aria-pressed="false">Attiva audio</button><button id="bypass">Entra con la guida</button></div>
+        </div>
+      </section>
+      <div id="tree-menu" hidden>
+        <div class="grove-title"><div class="eyebrow"><span class="dot"></span> Academy Night</div><h1>Il tuo contributo<span>.</span></h1></div>
+        <nav id="limbs" aria-label="Scegli un ramo dell’ulivo">
+          <svg id="veins" aria-hidden="true"></svg>
+          <button id="enter" class="twig" disabled>
+            <img src="/ulivo.ai/assets/softskills/recruiter.webp" alt="">
+            <span><small>Colloquio di lavoro</small><strong>Entra in ufficio</strong><em>Colloquio a voce · 3D</em></span>
+          </button>
+          <button id="commerciale" class="twig" disabled>
+            <img src="/ulivo.ai/assets/softskills/neutro.webp" alt="">
+            <span><small>Negoziazione commerciale</small><strong>Marco Bianchi</strong><em>Sala Acquisti · 3D</em></span>
+          </button>
+          <button id="from-olivia" class="twig">
+            <img src="/ulivo.ai/assets/softskills/olivia.webp" alt="">
+            <span><small>Tutor personale</small><strong>Olivia</strong><em>Prepara la risposta</em></span>
+          </button>
+          <button id="explore" class="twig" disabled>
+            <i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6z"/></svg></i>
+            <span><small>Villa Fassini</small><strong>Visita libera</strong><em>Esplora la mappa</em></span>
+          </button>
+          <button id="squad-entry" class="twig" aria-haspopup="dialog">
+            <i><svg viewBox="0 0 24 24"><path d="M8 3Q12 8 16 3L22 7 19 12 17 11V21H7V11L5 12 2 7Z"/><path d="M11 12h1v5"/></svg></i>
+            <span><small>Il team</small><strong>12 maglie</strong><em>Scoperte e minigiochi</em></span>
+          </button>
+          <button id="grove-settings" class="twig" aria-haspopup="dialog">
+            <i><svg viewBox="0 0 24 24"><path d="M3 6h7m4 0h7M3 12h3m4 0h11M3 18h11m4 0h3"/><circle cx="12" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></svg></i>
+            <span><small>Preferenze</small><strong>Impostazioni</strong><em>Grafica, audio e movimento</em></span>
+          </button>
+        </nav>
+        <div id="roots">
       <label id="intro-choice" hidden><input id="intro" type="checkbox" checked> Inizia da Villa Fassini <span>25 s</span></label>
+          <div id="load" role="status">Preparazione della scena…</div>
+          <button id="more-tools" aria-haspopup="dialog"><span id="ai-badge">Guida adattiva</span> Altre opzioni <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <dialog id="grove-tools" aria-labelledby="tool-heading">
+        <div><small>Ulivo.ai Academy</small><button aria-label="Chiudi" id="leave-tools">×</button></div>
+        <h2 id="tool-heading">Altre opzioni</h2>
       <div class="controls-web"><label><input id="captions" type="checkbox" checked> Sottotitoli</label>
       <label id="dictation-label"><input id="dictation" type="checkbox"> Dettatura del browser</label></div>
       <div id="engines"><button type="button" id="intelligence" aria-pressed="false">Attiva AI · 350 MB</button>
@@ -47,7 +80,8 @@
       <div class="input-links"><button class="link" id="mic-check">Prova il microfono</button>
       <button class="link" id="accessible">Vai al colloquio senza 3D</button>
       <button class="link" id="brief">La tua consegna</button>
-      <button class="link" id="voices">Confronta le voci</button><button class="link" id="squad-entry" aria-haspopup="dialog">✦ 12 maglie</button></div>
+      <button class="link" id="voices">Confronta le voci</button><button class="link" id="plain">Negoziazione in 2D</button></div>
+      </dialog>
     </section>
     <section id="roam" hidden aria-label="Esplorazione libera">
       <button id="tour-more" class="glass" aria-controls="tour-nav" aria-expanded="false">Mappa e menu</button>

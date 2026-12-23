@@ -6,6 +6,14 @@ Una simulazione interattiva di Flavio Giorgio Guarini per il caso Academy Night.
 
 Durante il colloquio o la trattativa con Marco Bianchi, apri **Menu** nella barra in alto. **Riprendi** mantiene la prova e il testo in bozza. **Schermata principale** e **Visita libera** chiudono la prova in corso e scartano le risposte non salvate.
 
+## L’ulivo e la villa
+
+La tanica indica l’avanzamento di Qwen3 quando il browser avvia il modello locale. Se preferisci evitare il download iniziale di circa 350 MB, scegli **Entra con la guida**. Sui dispositivi con risparmio dati, sui dispositivi touch con impostazioni predefinite e in assenza di WebGPU, la tanica segue la preparazione della villa. **Attiva audio** aggiunge il suono della pompa e dell’olio.
+
+Scegli un ramo per il colloquio, la negoziazione, Olivia, la visita libera, le 12 maglie o le impostazioni grafiche e audio. **Altre opzioni** raccoglie la modalità 2D, le preferenze dell’AI, le voci e il microfono. Puoi usare anche Tab e Invio.
+
+Nella fase a piedi del colloquio o della negoziazione, tocca la vetrata o avvicinati e premi **F**. Aspetta che l’anta scorra. Attraversa il varco con i comandi di movimento oppure scegli **Esci sul balcone**. Tocca le lanterne, le fioriere, le panchine, il cannocchiale o la ringhiera. **Rientra in ufficio** ti guida alla vetrata aperta più vicina. **E** attiva il comando di passaggio. Per chiudere la vetrata, libera prima la soglia.
+
 ## Una prova di tre minuti
 
 1. Apri **Entra in ufficio** e raggiungi la recruiter. Puoi saltare l’introduzione o scegliere il percorso senza 3D.
