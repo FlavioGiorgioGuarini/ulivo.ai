@@ -8,7 +8,9 @@ Durante il colloquio o la trattativa con Marco Bianchi, apri **Menu** nella barr
 
 ## L’ulivo e la villa
 
-All’apertura della pagina principale, Qwen3 si avvia automaticamente anche su telefoni e tablet compatibili, anche su rete mobile. Al primo accesso scarica circa 350 MB. La tanica segue il progresso del modello e raggiunge il 100% dopo l’inizializzazione di Qwen3 e la preparazione della scena. Agli accessi successivi il browser riutilizza i file locali se disponibili. **Attiva audio** aggiunge il suono della pompa e dell’olio. La grafica parte da **Cinematic**, salvo preferenze salvate. Se il dispositivo fatica a mantenere la fluidità, il gioco può ridurre i dettagli.
+All’apertura della pagina principale, Qwen3 si avvia automaticamente anche su telefoni e tablet compatibili, anche su rete mobile. Al primo accesso scarica circa 350 MB. La tanica segue il progresso del modello e raggiunge il 100% dopo l’inizializzazione di Qwen3 e la preparazione della scena. Agli accessi successivi il browser riutilizza i file locali se disponibili. La grafica parte da **Cinematic**, salvo preferenze salvate. Se il dispositivo fatica a mantenere la fluidità, il gioco può ridurre i dettagli.
+
+La musica, le voci e gli effetti sono attivi a ogni apertura del sito. Se il browser sospende l’audio automatico, basta toccare la pagina o premere un tasto. **Disattiva audio** silenzia tutto per la visita in corso. Puoi riattivare il suono dall’icona dell’altoparlante, dal menu della prova o dalle impostazioni. La musica si abbassa durante le battute e si ferma durante la registrazione e quando la pagina è nascosta. Il microfono si attiva solo su richiesta.
 
 Scegli un ramo per il colloquio, la negoziazione, Olivia, la visita libera, le 12 maglie o le impostazioni grafiche e audio. **Altre opzioni** raccoglie la modalità 2D, le preferenze dell’AI, le voci e il microfono. Puoi usare anche Tab e Invio.
 

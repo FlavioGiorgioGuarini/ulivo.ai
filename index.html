@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#090909"><title>Il tuo contributo · Ulivo.ai Academy</title>
   <link rel="icon" href="/ulivo.ai/ulivo.svg">
   <link rel="preload" href="/ulivo.ai/assets/academy/latta-evo.glb" as="fetch" crossorigin>
-  <script type="module" crossorigin src="/ulivo.ai/assets/index-ByBLlvVD.js"></script>
-  <link rel="stylesheet" crossorigin href="/ulivo.ai/assets/index-BhTwrDyv.css">
+  <script type="module" crossorigin src="/ulivo.ai/assets/index-DKVpyyYA.js"></script>
+  <link rel="stylesheet" crossorigin href="/ulivo.ai/assets/index-BqHae0Hj.css">
 </head>
 <body data-phase="home" data-press="loading">
   <canvas id="world" aria-label="Ufficio tridimensionale dell’Academy. Puoi usare il percorso assistito." role="img"></canvas>
@@ -17,6 +17,9 @@
     <div class="brand"><button id="squad-logo" title="Scopri la formazione" aria-label="Scopri la formazione" aria-haspopup="dialog"><img src="/ulivo.ai/ulivo.svg" alt="" width="31" height="31"></button>Ulivo.ai <span>Academy</span></div>
     <div class="journey" aria-label="Percorso"><span>Preparati</span><i></i><span>Dialoga</span><i></i><span>Rifletti</span></div>
     <div class="buttons">
+      <button id="site-sound" class="glass square" aria-label="Disattiva audio" title="Disattiva audio" data-sound>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="waves" d="M15.5 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14"/><path class="silent" d="m16 9 6 6m0-6-6 6"/></svg>
+      </button>
       <button id="scene-menu" hidden class="glass nav-menu" aria-haspopup="dialog" aria-controls="modal"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Menu</button>
       <button id="book" class="glass book" aria-label="Quaderno"><svg viewBox="0 0 24 24"><path d="M5 4a2 2 0 0 1 2-2h12v17H7a2 2 0 1 0 0 4h12M5 4v17M9 2v17M12 7h4"/></svg><span>Quaderno</span></button>
       <button id="options" class="glass square" aria-label="Pausa e impostazioni"><svg viewBox="0 0 24 24"><path d="M4 6h7m4 0h5M4 12h3m4 0h9M4 18h10m4 0h2"/><circle cx="13" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></svg></button>
@@ -31,7 +34,8 @@
           <div class="press-line"><span id="press-label" role="status">Preparazione della scena</span><strong id="press-pct">0%</strong></div>
           <progress id="press-level" aria-labelledby="press-label" max="100" value="0"></progress>
           <div id="press-info">Villa Fassini · Roma</div>
-          <div class="press-actions"><button id="pour-sound" aria-pressed="false">Attiva audio</button><button id="bypass">Entra con la guida</button></div>
+          <div id="audio-hint" hidden role="status">Tocca lo schermo per sentire l’audio.</div>
+          <div class="press-actions"><button id="pour-sound" data-sound aria-pressed="true">Disattiva audio</button><button id="bypass">Entra con la guida</button></div>
         </div>
       </section>
       <div id="tree-menu" hidden>
